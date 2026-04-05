@@ -1,0 +1,19 @@
+nohup: ignorando entrada
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 624 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+19:14:46 [vite] hmr update /src/App.jsx
+19:17:45 [vite] hmr update /src/App.jsx
+19:18:05 [vite] hmr update /src/App.css
+19:23:20 [vite] hmr update /src/App.jsx
+19:26:10 [vite] hmr update /src/App.jsx
+19:26:58 [vite] hmr update /src/App.jsx
+19:33:17 [vite] hmr update /src/App.jsx
+19:34:04 [vite] hmr update /src/App.jsx
+19:36:11 [vite] hmr update /src/App.jsx
